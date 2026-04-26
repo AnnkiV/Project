@@ -59,7 +59,7 @@ Department(){
 
 
 
-    //setUndecorated(true);
+    setUndecorated(true);
     setSize(700,500);
     setLayout(null);
     setLocation(350,250);

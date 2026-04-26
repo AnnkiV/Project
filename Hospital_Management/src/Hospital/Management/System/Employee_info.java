@@ -4,6 +4,8 @@ import net.proteanit.sql.DbUtils;
 
 import javax.swing.*;
 import java.awt.*;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
 import java.sql.ResultSet;
 
 public class Employee_info extends JFrame {
@@ -17,7 +19,7 @@ public class Employee_info extends JFrame {
 
         JTable table = new JTable();
         table.setBounds(10,34,1000,150);
-        table.setBackground(new Color(90,156,163));
+        table.setBackground(new Color(109,164,170));
         table.setFont(new Font("Times New Roman", Font.BOLD,17));
         table.setGridColor(Color.BLACK);
 
@@ -57,10 +59,61 @@ public class Employee_info extends JFrame {
             e.printStackTrace();
         }*/
 
+        JLabel label1 = new JLabel("ID");
+        label1.setBounds(35,9,70,20);
+        label1.setFont(new Font("Times New Roman", Font.BOLD,14));
+        panel.add(label1);
+
+        JLabel label2 = new JLabel("Name");
+        label2.setBounds(155,9,70,20);
+        label2.setFont(new Font("Times New Roman", Font.BOLD,14));
+        panel.add(label2);
+
+        JLabel label3 = new JLabel("Age");
+        label3.setBounds(275,9,70,20);
+        label3.setFont(new Font("Times New Roman", Font.BOLD,14));
+        panel.add(label3);
+
+        JLabel label4 = new JLabel("Phone No");
+        label4.setBounds(360,9,70,20);
+        label4.setFont(new Font("Times New Roman", Font.BOLD,14));
+        panel.add(label4);
+
+        JLabel label5 = new JLabel("Salary");
+        label5.setBounds(500,9,70,20);
+        label5.setFont(new Font("Times New Roman", Font.BOLD,14));
+        panel.add(label5);
+
+        JLabel label6 = new JLabel("Email");
+        label6.setBounds(635,9,70,20);
+        label6.setFont(new Font("Times New Roman", Font.BOLD,14));
+        panel.add(label6);
+
+        JLabel label7 = new JLabel("Aadhar No");
+        label7.setBounds(850,9,70,20);
+        label7.setFont(new Font("Times New Roman", Font.BOLD,14));
+        panel.add(label7);
+
+        JButton b = new JButton("Back");
+        b.setBounds(400,420,130,30);
+        b.setForeground(Color.BLACK);
+        b.setBackground(Color.GRAY);
+        b.setBorder(BorderFactory.createLineBorder(Color.BLACK));
+        panel.add(b);
+        b.addActionListener(new ActionListener(){
+
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                setVisible(false);
+            }
+        });
 
 
 
 
+
+
+        setUndecorated(true);
         setSize(1000,600);
         setLocation(350,230);
         setLayout(null);

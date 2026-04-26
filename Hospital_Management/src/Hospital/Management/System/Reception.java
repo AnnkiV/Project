@@ -88,7 +88,7 @@ public class Reception  extends JFrame{
 			@Override
 			public void actionPerformed(ActionEvent e) {
 				// TODO Auto-generated method stub
-				
+				new Employee_info();
 			}
 		});
 		
